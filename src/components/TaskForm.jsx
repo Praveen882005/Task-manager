@@ -1,0 +1,1 @@
+import {useState} from 'react';export default function TaskForm({addTask}){const [title,setTitle]=useState('');const s=e=>{e.preventDefault();if(!title.trim())return;addTask(title);setTitle('');};return <form onSubmit={s}><input value={title} onChange={e=>setTitle(e.target.value)} placeholder='Enter Task'/><button>Add Task</button></form>}
